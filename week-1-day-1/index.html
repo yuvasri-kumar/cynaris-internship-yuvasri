@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HTML5 Structure and Semantics</title>
+
+    <meta name="description" content="A simple webpage demonstrating HTML5 structure, semantic elements and web accessibility.">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header aria-label="Website header">
+        <h1>HTML5 Structure and Semantics</h1>
+        <p>Learning the basics of HTML5</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#learning">Learning</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="home" aria-label="Main content">
+
+        <!-- Article -->
+        <article aria-label="HTML5 introduction">
+
+            <h2>Introduction to HTML5</h2>
+
+            <p>
+                HTML5 is used to create and structure web pages.
+                It provides semantic elements that make content
+                easier to understand.
+            </p>
+
+            <!-- Section 1 -->
+            <section id="learning" aria-label="Learning topics">
+
+                <h3>What I Learned</h3>
+
+                <ul>
+                    <li>HTML5 document structure</li>
+                    <li>Semantic elements</li>
+                    <li>Web accessibility</li>
+                    <li>SEO basics</li>
+                </ul>
+
+            </section>
+
+            <!-- Section 2 -->
+            <section aria-label="Importance of semantic HTML">
+
+                <h3>Importance of Semantic HTML</h3>
+
+                <p>
+                    Semantic elements improve website structure,
+                    accessibility and readability.
+                </p>
+
+            </section>
+
+        </article>
+
+        <!-- Aside -->
+        <aside aria-label="Additional information">
+
+            <h3>Quick Notes</h3>
+
+            <p>
+                Semantic elements include header, nav, main,
+                article, section, aside and footer.
+            </p>
+
+        </aside>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="about" aria-label="Website footer">
+
+        <p>&copy; 2026 HTML5 Learning Page</p>
+
+        <p>Created as part of my Full Stack Development Internship.</p>
+
+    </footer>
+
+</body>
+
+</html>
