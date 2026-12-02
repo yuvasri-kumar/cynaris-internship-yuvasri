@@ -1,0 +1,154 @@
+
+/* Basic styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+/* Header */
+.header {
+    background-color: #243b55;
+    color: white;
+    padding: 1.5rem 4%;
+}
+
+.header-content h1 {
+    font-size: 1.8rem;
+}
+
+.header-content p {
+    color: #dce5ef;
+}
+
+/* Navigation */
+.navigation {
+    background-color: white;
+    padding: 1rem 4%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    border-bottom: 1px solid #ddd;
+}
+
+.navigation a {
+    color: #243b55;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navigation a:hover {
+    color: #0077b6;
+}
+
+/* Main layout - Mobile first */
+main {
+    width: 92%;
+    max-width: 75rem;
+    margin: 2rem auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+}
+
+.welcome-section,
+.summary-card,
+.content-section,
+.side-section {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid #e5e7eb;
+}
+
+h2 {
+    color: #243b55;
+    margin-bottom: 0.75rem;
+}
+
+.summary-section {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.summary-card h3 {
+    color: #52677e;
+    font-size: 1rem;
+}
+
+.summary-card .number {
+    color: #0077b6;
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0.5rem 0;
+}
+
+.content-section ul {
+    padding-left: 1.5rem;
+}
+
+.side-section {
+    background-color: #eaf1f8;
+}
+
+.side-section p {
+    margin-bottom: 0.5rem;
+}
+
+/* Footer */
+footer {
+    background-color: #243b55;
+    color: white;
+    text-align: center;
+    padding: 1.25rem;
+    margin-top: 2rem;
+}
+
+/* Tablet - 768px and above */
+@media (min-width: 48rem) {
+
+    .summary-section {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    main {
+        gap: 1.5rem;
+    }
+
+    .welcome-section {
+        padding: 2rem;
+    }
+}
+
+/* Desktop - 1200px and above */
+@media (min-width: 75rem) {
+
+    main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem;
+    }
+
+    .welcome-section,
+    .summary-section {
+        grid-column: span 2;
+    }
+
+    .summary-card,
+    .content-section,
+    .side-section {
+        padding: 2rem;
+    }
+
+    .navigation {
+        gap: 2rem;
+    }
+}
