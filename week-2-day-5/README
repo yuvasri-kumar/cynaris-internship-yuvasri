@@ -1,0 +1,53 @@
+
+# Weather App
+
+## Project Description
+A simple and responsive Weather App that allows users to check the current weather details of any city.
+
+## Features
+- Search weather by city name.
+- Display current temperature.
+- Show weather conditions.
+- Display feels-like temperature.
+- Show humidity percentage.
+- Display wind speed.
+- Error message for invalid city names.
+- Responsive design for mobile and desktop.
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+- Fetch API
+- Open-Meteo Weather API
+
+## Project Structure
+```text
+week-2-day-5/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+## How to Run
+1. Download or clone the repository.
+2. Open the project folder in VS Code.
+3. Open `index.html` using Live Server.
+4. Enter a city name in the search box.
+5. Click Search to view weather details.
+
+## API Used
+Open-Meteo API is used to retrieve city coordinates and current weather information.
+
+Website: https://open-meteo.com/
+
+## Screenshot
+Add your project screenshot here after testing.
+
+## Live Demo
+Add your GitHub Pages deployment link here after deployment.
+
+## Author
+Yuvasri Kumar
