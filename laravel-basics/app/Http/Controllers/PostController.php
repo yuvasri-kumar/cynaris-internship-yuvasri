@@ -9,7 +9,11 @@ class PostController extends Controller
 {
     public function index()
     {
-        $posts = Post::latest()->get();
+        $posts = Post::with('comments')
+            ->where('id', '>', 0)
+            ->orderBy('created_at', 'desc')
+            ->get();
+
         return view('posts.index', compact('posts'));
     }
 
@@ -25,7 +29,15 @@ class PostController extends Controller
             'content' => 'required',
         ]);
 
-        $validated['user_id'] = 1;
+        $user = \App\Models\User::firstOrCreate(
+            ['email' => 'test@example.com'],
+            [
+                'name' => 'Test User',
+                'password' => bcrypt('password'),
+            ]
+        );
+
+        $validated['user_id'] = $user->id;
 
         Post::create($validated);
 
@@ -34,6 +46,8 @@ class PostController extends Controller
 
     public function show(Post $post)
     {
+        $post->load('comments');
+
         return view('posts.show', compact('post'));
     }
 
