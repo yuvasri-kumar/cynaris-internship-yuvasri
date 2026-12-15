@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Check current weather conditions for any city.">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Weather App</h1>
+            <p>Check the weather in your city</p>
+        </header>
+
+        <main>
+            <form id="searchForm">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Enter city name"
+                    aria-label="City name"
+                    required
+                >
+                <button type="submit">Search</button>
+            </form>
+
+            <p id="message" role="status"></p>
+
+            <section id="weatherCard" class="weather-card" hidden>
+                <h2 id="cityName"></h2>
+                <p id="weatherCondition"></p>
+                <div class="temperature">
+                    <span id="temperature"></span>°C
+                </div>
+
+                <div class="weather-details">
+                    <div>
+                        <span>Feels Like</span>
+                        <strong id="feelsLike"></strong>
+                    </div>
+                    <div>
+                        <span>Humidity</span>
+                        <strong id="humidity"></strong>
+                    </div>
+                    <div>
+                        <span>Wind Speed</span>
+                        <strong id="windSpeed"></strong>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Weather App</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
