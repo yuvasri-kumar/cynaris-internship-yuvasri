@@ -1,0 +1,2 @@
+<h1>Post a job</h1><form method="POST" action="{{ route('jobs.store') }}">@csrf
+<label>Title <input name="title" required></label><label>Company <input name="company" required></label><label>Location <input name="location" required></label><label>Description <textarea name="description" required></textarea></label><button>Publish</button></form>

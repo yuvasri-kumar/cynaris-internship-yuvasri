@@ -1,0 +1,3 @@
+<h1>{{ $job->title }}</h1><p>{{ $job->company }} — {{ $job->location }}</p><div>{{ $job->description }}</div>
+<h2>Apply</h2><form method="POST" enctype="multipart/form-data" action="{{ route('applications.store',$job) }}">@csrf
+<label>Name <input name="applicant_name" required></label><label>Email <input type="email" name="email" required></label><label>Resume <input type="file" name="resume" accept=".pdf,.doc,.docx"></label><button>Submit application</button></form>
