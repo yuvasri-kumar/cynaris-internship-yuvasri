@@ -1,0 +1,1 @@
+<h1>Account</h1><p>Protected by auth middleware.</p>

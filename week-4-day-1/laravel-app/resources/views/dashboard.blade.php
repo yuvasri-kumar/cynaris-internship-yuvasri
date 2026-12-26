@@ -1,0 +1,1 @@
+<h1>Dashboard</h1><p>Protected by auth middleware.</p>
