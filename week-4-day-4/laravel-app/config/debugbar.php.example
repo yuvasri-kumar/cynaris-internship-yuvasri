@@ -1,0 +1,3 @@
+<?php
+// Publish the package config with: php artisan vendor:publish --provider="Barryvdh\\Debugbar\\ServiceProvider"
+return ['enabled' => env('DEBUGBAR_ENABLED', env('APP_DEBUG', false))];
